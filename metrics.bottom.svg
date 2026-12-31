@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="219.08578882052925" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="219.08578882052925" y="0" width="175.12371686198182" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="394.20950568251106" y="0" width="36.920259532821795" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="431.1297652153329" y="0" width="28.87023478466714" height="8" fill="#878787"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="220.83972009066662" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="220.83972009066662" y="0" width="173.87263211783417" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="394.71235220850076" y="0" width="36.638072502046086" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="431.35042471054686" y="0" width="28.649575289453136" height="8" fill="#878787"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -36,7 +36,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>47.63%</div>
+                                <div>48.01%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -47,7 +47,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>8.03%</div>
+                                <div>7.96%</div>
                             </small>
                         </div>
                     </section>
@@ -60,7 +60,7 @@
                                 PHP
                             </div>
                             <small>
-                                <div>38.07%</div>
+                                <div>37.8%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -71,7 +71,7 @@
                                 Hack
                             </div>
                             <small>
-                                <div>6.28%</div>
+                                <div>6.23%</div>
                             </small>
                         </div>
                     </section>
